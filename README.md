@@ -384,3 +384,147 @@ No additional dependencies or installation are required.
 This project was developed to strengthen JavaScript fundamentals, independent problem-solving, debugging, input validation, and DOM manipulation skills.
 
 It was built as part of a JavaScript learning bootcamp, with an emphasis on understanding application logic and testing edge cases.
+
+# Interactive API Task Manager
+
+A responsive Task Manager built using HTML, CSS, and Vanilla JavaScript. This project demonstrates REST API integration, asynchronous programming, CRUD operations, DOM manipulation, and application state management.
+
+![Project Preview](api-task-manager1.png)
+![Project Preview](api-task-manager2.png)
+
+## Features
+
+- Fetch existing tasks from an external API.
+- Create new tasks.
+- Mark tasks as completed or pending.
+- Delete individual tasks.
+- Filter tasks by All, Completed, and Pending.
+- Dynamically update the UI without refreshing the page.
+- Display loading, success, and error messages.
+- Validate empty user inputs.
+- Manage newly created tasks locally using unique IDs.
+- Responsive user interface.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Fetch API
+- JSONPlaceholder REST API
+
+## HTTP Methods
+
+| Method | Operation |
+|--------|-----------|
+| GET | Retrieve existing tasks |
+| POST | Create new tasks |
+| PATCH | Update task completion status |
+| DELETE | Remove tasks |
+
+## How It Works
+
+The application retrieves tasks from JSONPlaceholder and stores them in a central JavaScript array.
+
+When a user creates, updates, or deletes a task, the application updates its local state and re-renders the task list while preserving the active filter.
+
+### Application Flow
+
+```text
+User Interaction
+       |
+       v
+Event Listener
+       |
+       v
+API Request / Local Operation
+       |
+       v
+Update Application State
+       |
+       v
+Apply Current Filter
+       |
+       v
+Render Updated UI
+```
+
+## Key JavaScript Concepts
+
+- Async/await
+- Promises
+- Fetch API
+- Try/catch/finally
+- Event listeners
+- DOM manipulation
+- Array methods: push(), filter(), and forEach()
+- Object manipulation
+- Function parameters and return values
+- Conditional logic
+- Template literals
+- Application state management
+- Reusable functions
+- HTTP error handling
+
+## Code Organization
+
+| Function | Responsibility |
+|----------|---------------|
+| loadTask() | Fetch and store existing tasks |
+| createTask() | Create and store new tasks |
+| updateFunction() | Update task completion status |
+| deletedTask() | Delete tasks |
+| renderTask() | Render an individual task |
+| renderTasks() | Render a collection of tasks |
+| applyFilter() | Filter tasks and synchronize the UI |
+
+## Handling Mock API Limitations
+
+JSONPlaceholder simulates API write operations but does not permanently store changes.
+
+To handle newly created tasks, the application assigns unique negative IDs and performs subsequent update and delete operations locally.
+
+This prevents duplicate ID conflicts and unnecessary API requests.
+
+All modifications are session-based and reset when the page is refreshed.
+
+## Getting Started
+
+1. Download or clone this repository.
+2. Open `index.html` in your browser.
+3. Start managing tasks.
+
+An internet connection is required for API requests.
+
+No additional dependencies or installation are required.
+
+## What I Learned
+
+Through this project, I developed a deeper understanding of:
+
+- Connecting frontend applications to REST APIs.
+- Handling asynchronous operations and HTTP errors.
+- Synchronizing application data with the user interface.
+- Breaking complex features into smaller, manageable problems.
+- Designing reusable functions.
+- Debugging logical errors and handling edge cases.
+- Managing application state without a frontend framework.
+
+## Future Improvements
+
+- Persistent storage using a real backend.
+- Task editing functionality.
+- Search and sorting.
+- Task priorities and due dates.
+- Improved accessibility.
+- Automated testing.
+- Migration to TypeScript and React.
+
+## Project Status
+
+Core functionality implemented.
+
+Built as part of my software engineering learning journey, 
+with a focus on practical problem-solving, clean code, 
+and understanding how frontend applications communicate 
+with APIs.
